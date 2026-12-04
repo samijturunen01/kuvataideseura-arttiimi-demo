@@ -57,7 +57,7 @@ export function ExhibitionsPage() {
         <div className="relative aspect-[4/3] overflow-hidden rounded-[2rem]">
           <ResponsiveImage
             name="nayttely-kirjasto"
-            alt="Arttiimin näyttely Kuopion kaupunginkirjaston näyttelytilassa: maalauksia seinillä ja näyttelytelineissä."
+            alt="Kuopio taiteen silmin -näyttely Kuopion kaupunginkirjaston näyttelytilassa marraskuussa 2025: maalauksia seinillä ja näyttelytelineissä."
             fill
             priority
             sizes="(min-width: 1024px) 30rem, calc(100vw - 2.5rem)"
@@ -151,7 +151,7 @@ export function ExhibitionsPage() {
             </figure>
             <figure data-reveal="">
               <div className="relative aspect-square overflow-hidden rounded-[1.5rem]">
-                <ResponsiveImage name="nayttely-kirjasto-maisemat" alt="Kolme maisemamaalausta valkoisella näyttelyseinällä pääkirjastossa." fill sizes="(min-width: 1024px) 17rem, calc(50vw - 2rem)" imgClassName="h-full w-full object-cover" />
+                <ResponsiveImage name="nayttely-kirjasto-maisemat" alt="Kolme maisemamaalausta Kuopio taiteen silmin -näyttelyssä pääkirjastossa 2025." fill sizes="(min-width: 1024px) 17rem, calc(50vw - 2rem)" imgClassName="h-full w-full object-cover" />
               </div>
             </figure>
           </div>

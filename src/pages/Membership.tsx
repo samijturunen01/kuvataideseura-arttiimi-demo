@@ -70,7 +70,7 @@ export function MembershipPage() {
                 imgClassName="h-full w-full object-cover"
               />
             </div>
-            <figcaption className="mt-3 text-[0.95rem] text-ink-mute">Yksityiskohta Taiteiden Yön yhteismaalauksesta 2026.</figcaption>
+            <figcaption className="mt-3 text-[0.95rem] text-ink-mute">Yksityiskohta Taiteiden Yön katumaalauksesta 2025.</figcaption>
           </figure>
         </div>
       </section>

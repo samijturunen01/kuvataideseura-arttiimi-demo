@@ -86,7 +86,7 @@ function Hero() {
             ))}
           </div>
           <figcaption className="mx-auto -mt-2 max-w-sm text-center text-[0.95rem] text-ink-soft">
-            Taiteiden Yö 28.8.2026: yli 200 osallistujaa maalasi Kauppakadulla yhteisen teoksen arttiimilaisten ohjauksessa.
+            Katumaalaustyöpaja Taiteiden Yössä 2025: mukaan pääsivät kaikki lapsista isovanhempiin, myös rollaattorin ja pyörätuolin kanssa.
           </figcaption>
         </figure>
       </div>

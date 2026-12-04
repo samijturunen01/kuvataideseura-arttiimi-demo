@@ -115,7 +115,7 @@ export function CtaLink({
 /** Page header used by every subpage: kicker, H1, lead, spectrum. */
 export function PageHero({ kicker, title, lead, color = 0, children }: { kicker: string; title: ReactNode; lead: ReactNode; color?: number; children?: ReactNode }) {
   return (
-    <header className="relative overflow-hidden border-b border-line">
+    <div className="relative overflow-hidden border-b border-line">
       <div className="mx-auto grid max-w-7xl gap-10 px-5 pt-14 pb-14 sm:px-8 md:pt-20 lg:grid-cols-[1.25fr_1fr] lg:items-end">
         <div>
           <p className="kicker flex items-center gap-3 text-ink-soft">
@@ -128,6 +128,6 @@ export function PageHero({ kicker, title, lead, color = 0, children }: { kicker:
         {children ? <div>{children}</div> : null}
       </div>
       <Spectrum className="mx-auto max-w-7xl px-5 pb-1 sm:px-8" />
-    </header>
+    </div>
   )
 }

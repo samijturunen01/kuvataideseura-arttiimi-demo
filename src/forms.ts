@@ -23,9 +23,9 @@ export const contactForm: FormSpec = {
   fields: [
     { name: 'aihe', label: 'Mitä asiasi koskee?', type: 'radio', required: true, options: topics },
     { name: 'opiskelija', label: 'Olen opiskelija (jäsenmaksu 15 €)', type: 'checkbox', showWhen: (v) => v.aihe === 'jasenyys' },
-    { name: 'nimi', label: 'Nimi', type: 'text', required: true, minLength: 2, maxLength: 80, autoComplete: 'name' },
-    { name: 'sahkoposti', label: 'Sähköposti', type: 'email', required: true, maxLength: 120, autoComplete: 'email' },
-    { name: 'puhelin', label: 'Puhelinnumero', type: 'tel', maxLength: 30, autoComplete: 'tel' },
+    { name: 'name', label: 'Nimi', type: 'text', required: true, minLength: 2, maxLength: 80, autoComplete: 'name' },
+    { name: 'email', label: 'Sähköposti', type: 'email', required: true, maxLength: 120, autoComplete: 'email' },
+    { name: 'phone', label: 'Puhelinnumero', type: 'tel', maxLength: 30, autoComplete: 'tel' },
     {
       name: 'esittely',
       label: 'Kerro halutessasi itsestäsi ja taiteestasi',
@@ -34,7 +34,7 @@ export const contactForm: FormSpec = {
       showWhen: (v) => v.aihe === 'jasenyys',
     },
     {
-      name: 'viesti',
+      name: 'message',
       label: 'Viesti',
       type: 'textarea',
       required: true,

@@ -44,14 +44,14 @@ export function StudioPage() {
             </SectionHead>
             <div className="relative mt-10 aspect-[4/3] overflow-hidden rounded-[2rem]" data-reveal="">
               <ResponsiveImage
-                name="pikkujoulut-tyotilassa"
-                alt="Arttiimin jäseniä pitkän pöydän ääressä toimitiloissa, seinillä maalauksia."
+                name="pikkujoulut-2024"
+                alt="Arttiimilaisia pikkujoulupöydän ääressä, seinillä maalauksia."
                 fill
                 sizes="(min-width: 1024px) 34rem, calc(100vw - 2.5rem)"
                 imgClassName="h-full w-full object-cover"
               />
             </div>
-            <p className="mt-3 text-[0.95rem] text-ink-mute">Jäsenilta Arttiimin toimitiloissa.</p>
+            <p className="mt-3 text-[0.95rem] text-ink-mute">Arttiimilaisten pikkujoulut joulukuussa 2024.</p>
           </div>
           <div>
             <table className="w-full border-collapse text-left">

@@ -228,6 +228,14 @@ export const events2026: ArttiimiEvent[] = [
     status: 'past',
     text: 'Arttiimi esitteli toimintaansa: taidekirpputori ja taidearpajaiset. Käsillä ry:n kahvila, kehruunäytös, musiikkia ja lasten leikkipiha.',
   },
+  {
+    date: '25.2.2026',
+    title: 'Teoksia hyvinvointialueen taidekokoelmiin',
+    kind: 'Tapahtuma',
+    place: 'Pohjois-Savon hyvinvointialue',
+    status: 'past',
+    text: 'Arttiimi lahjoitti teoksia Kuopio taiteen silmin -näyttelystä Pohjois-Savon hyvinvointialueen taidekokoelmiin. Teokset tulevat esille KYS Kampuksen uudelle Harjulan vuodeosastolle.',
+  },
 ]
 
 /** Exhibition archive as published by the association. */

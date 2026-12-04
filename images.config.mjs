@@ -12,17 +12,17 @@ export default {
   /** Artworks are reproduced at a higher quality: colour and texture matter. */
   quality: 82,
   images: {
-    // Hero: Taiteiden Yö 2026, community street painting guided by members (square for the disc frame)
-    'hero-taiteiden-yo': { file: `${fb}/taiteiden-yo-2026-yhteismaalaus.jpg`, widths: [360, 520, 720, 960, 1150], crop: [430, 0, 1153, 1153] },
-    'taiteiden-yo-maalaajat': { file: `${fb}/taiteiden-yo-2026-maalaajat.jpg`, widths: [480, 720, 1000] },
-    'taiteiden-yo-lahikuva': { file: `${fb}/taiteiden-yo-2026-maalaus-lahikuva.jpg`, widths: [480, 720, 1000] },
+    // Hero: Taiteiden Yö 29.8.2025, community street painting guided by members (square for the disc frame)
+    'hero-taiteiden-yo': { file: `${fb}/taiteiden-yo-2025-yhteismaalaus.jpg`, widths: [360, 520, 720, 960, 1150], crop: [430, 0, 1153, 1153] },
+    'taiteiden-yo-maalaajat': { file: `${fb}/taiteiden-yo-2025-maalaajat.jpg`, widths: [480, 720, 1000] },
+    'taiteiden-yo-lahikuva': { file: `${fb}/taiteiden-yo-2025-maalaus-lahikuva.jpg`, widths: [480, 720, 1000] },
     'nayttely-aitta': { file: `${fb}/nayttely-korttelimuseo-aitta.jpg`, widths: [480, 720, 1000, 1400, 2000] },
     'nayttely-veistokset': { file: `${fb}/nayttely-korttelimuseo-veistokset.jpg`, widths: [480, 720, 1000, 1400] },
     'avajaiset-korttelimuseo': { file: `${fb}/avajaiset-korttelimuseo.jpg`, widths: [480, 720, 1000, 1400] },
     'nayttely-kirjasto': { file: `${fb}/nayttely-kaupunginkirjasto.jpg`, widths: [480, 720, 1000, 1400] },
     'nayttely-kirjasto-maisemat': { file: `${fb}/nayttely-kaupunginkirjasto-maisemat.jpg`, widths: [480, 720, 1000, 1400] },
-    'jasenet-tyotilassa': { file: `${fb}/jasenet-tyotilassa.jpg`, widths: [480, 720, 1000, 1400, 2000] },
-    'pikkujoulut-tyotilassa': { file: `${fb}/pikkujoulut-tyotilassa.jpg`, widths: [480, 720, 1000, 1400] },
+    'teoslahjoitus-2026': { file: `${fb}/teoslahjoitus-2026.jpg`, widths: [480, 720, 1000, 1400, 2000] },
+    'pikkujoulut-2024': { file: `${fb}/pikkujoulut-2024.jpg`, widths: [480, 720, 1000, 1400] },
     'piha-maria-jotunin-koulu': { file: `${fb}/piha-maria-jotunin-koulu.jpg`, widths: [480, 720, 1000] },
     // Members' artworks (titles and artists as credited on the association's own website)
     'teos-laitinen': { file: `${blog}/teos-tapani-laitinen-terveisia-2024.jpg`, widths: [400, 640, 900, 1200], quality: 86 },

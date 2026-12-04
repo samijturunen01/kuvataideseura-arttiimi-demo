@@ -14,12 +14,12 @@ export function PrivacyPage() {
       <p className="kicker flex items-center gap-3 text-ink-soft">
         <Dab color={0} /> Kuvataideseura Arttiimi ry
       </p>
-      <h1 className="mt-5 text-[clamp(2.6rem,6vw,4.4rem)]">{notice.title}</h1>
+      <h1 className="mt-5 text-[clamp(2.1rem,9vw,4.4rem)]">{notice.title}</h1>
       <Spectrum className="mt-8" />
       <PrivacyNotice
         forms={allForms}
         fieldNames={fieldNames}
-        className="mt-10 space-y-4 text-lg [&_h2]:font-display"
+        className="mt-10 space-y-4 text-lg [overflow-wrap:anywhere] [&_h2]:font-display"
         headingClassName="pt-6 text-[1.9rem]"
         listClassName="list-disc space-y-1 pl-6"
         linkClassName="wash-link"

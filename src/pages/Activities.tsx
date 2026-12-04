@@ -21,8 +21,8 @@ export function ActivitiesPage() {
       >
         <div className="relative aspect-[16/10] overflow-hidden rounded-[2rem]">
           <ResponsiveImage
-            name="jasenet-tyotilassa"
-            alt="Arttiimin jäseniä toimitiloissa esittelemässä maalaamiaan teoksia."
+            name="teoslahjoitus-2026"
+            alt="Arttiimilaisia esittelemässä teoksia, jotka yhdistys lahjoitti Pohjois-Savon hyvinvointialueen taidekokoelmiin helmikuussa 2026."
             fill
             priority
             sizes="(min-width: 1024px) 30rem, calc(100vw - 2.5rem)"
@@ -152,7 +152,7 @@ export function ActivitiesPage() {
                 imgClassName="h-full w-full object-cover"
               />
             </div>
-            <p className="mt-3 text-[0.95rem] text-ink-mute">Yhteismaalaus Taiteiden Yössä 2026.</p>
+            <p className="mt-3 text-[0.95rem] text-ink-mute">Katumaalaustyöpaja Taiteiden Yössä 2025.</p>
           </div>
         </div>
       </section>
