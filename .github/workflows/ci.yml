@@ -22,11 +22,12 @@ jobs:
       - run: npm ci
       - run: npm run lint
       - run: npm run typecheck
+      # Chromium first: scripts/report-pdf.test.mjs (a unit test) launches it.
+      - run: npx playwright install --with-deps chromium || npx playwright install chromium
       - run: npm test
       - run: npm run build
       - run: npm run check
       - run: npm run check:secrets
 
       # Runner images ship the Chromium system libraries; fall back to a plain install if apt mirrors are down.
-      - run: npx playwright install --with-deps chromium || npx playwright install chromium
       - run: npm run test:e2e

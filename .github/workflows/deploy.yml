@@ -64,6 +64,8 @@ jobs:
 
       - run: npm run lint
       - run: npm run typecheck
+      # Chromium first: scripts/report-pdf.test.mjs (a unit test) launches it.
+      - run: npx playwright install --with-deps chromium || npx playwright install chromium
       - run: npm test
       - run: npm run build
       - run: npm run check
@@ -71,8 +73,6 @@ jobs:
 
       - name: Deployment gate
         run: npm run verify:deploy
-
-      - run: npx playwright install --with-deps chromium || npx playwright install chromium
       - run: npm run test:e2e
 
       - uses: actions/upload-pages-artifact@v5
