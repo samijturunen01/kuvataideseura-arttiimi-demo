@@ -61,10 +61,10 @@ Phase 13 – deployment (see Deployment status).
 User authorisation (Master Prompt §8) covers logo and association photos. All photos from the association's Facebook page / blog; artworks credited as published. docs/ASSET_PROVENANCE.md.
 
 ## Testing status
-`npm run validate`: lint, typecheck, 134 unit tests, build, check-dist (0 errors, 0 warnings), secrets, Playwright (starter + site suites) – see the last run in the handover.
+4.12.2026: `npm run validate` green – lint, typecheck, 134 unit tests, build, check-dist 0 errors / 0 warnings, check:secrets, Playwright 121 passed / 5 skipped (starter conditionals). Customer suite (18 tests desktop+mobile) also passed against the live URL (`LIVE_URL=… npx playwright test tests/site`). Visual review at 1440 and 390 px; overflow checks 360–1440 px. Report PDF visually inspected (5 pages).
 
 ## Deployment status
-See handover / git log. Repository variable `DEPLOY_ENABLED=true`, Pages source GitHub Actions.
+Live on GitHub Pages via Actions (`DEPLOY_ENABLED=true`). Project workflows were changed so Chromium is installed **before** `npm test` (starter 2.3.0's `scripts/report-pdf.test.mjs` needs it; CI failed otherwise) – proposed as a starter fix, starter not modified.
 
 ## Next recommended action
 Present the demo and report to the association; on approval move to production mode.

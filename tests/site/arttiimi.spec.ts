@@ -52,11 +52,12 @@ test('membership: the form preselects membership and shows the student option', 
 
 test('membership: a demo submission says nothing was sent', async ({ page }) => {
   const requests: string[] = []
-  page.on('request', (r) => {
-    if (!r.url().startsWith('http://127.0.0.1') && !r.url().startsWith('http://localhost')) requests.push(r.url())
-  })
   await page.goto(url('/jasenyys'))
   await ready(page)
+  const origin = new URL(page.url()).origin
+  page.on('request', (r) => {
+    if (new URL(r.url()).origin !== origin) requests.push(r.url())
+  })
   const form = page.locator('form[data-form="contact"]')
   await form.getByLabel(/^Nimi/).fill('Testi Henkilö')
   await form.getByLabel(/^Sähköposti/).fill('testi@example.com')
