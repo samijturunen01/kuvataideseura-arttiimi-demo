@@ -114,31 +114,32 @@ export const site = {
   locales: ['fi'],
   deployment: {
     repository: 'kuvataideseura-arttiimi-demo',
-    githubOwner: '',
+    githubOwner: 'samijturunen01',
     productionUrl: '',
   },
   business: {
-    legalName: '',
+    legalName: 'Kuvataideseura Arttiimi ry',
+    // No business ID (Y-tunnus) was found in the YTJ register for the association (checked 4.12.2026).
     businessId: '',
-    phone: '',
-    email: '',
-    address: { street: '', postalCode: '', city: '', country: 'FI' },
-    areaServed: [],
-    sameAs: [],
-    schemaType: 'LocalBusiness',
+    phone: '040 9365022',
+    email: 'arttiimikuvataideseura@gmail.com',
+    address: { street: 'Vuorikatu 9 C', postalCode: '70100', city: 'Kuopio', country: 'FI' },
+    areaServed: ['Kuopio'],
+    sameAs: ['https://www.facebook.com/Arttiimi', 'https://www.instagram.com/arttiimi/'],
+    schemaType: 'Organization',
   },
   seo: {
     titleTemplate: '%s | Kuvataideseura Arttiimi ry',
-    ogImage: '',
-    ogImageAlt: '',
+    ogImage: 'images/og-arttiimi.jpg',
+    ogImageAlt: 'Kuvataideseura Arttiimi ry:n logo ja yhteismaalaus Kuopion Taiteiden Yössä',
   },
   forms: {
     captchaAction: 'contact',
   },
   privacy: {
-    updated: '2026-12-03',
+    updated: '2026-12-04',
     retention: {},
-    embeds: [],
+    embeds: ['google-maps'],
   },
   integrations: {
     analytics: { selected: false, provider: 'ga4' },
@@ -146,6 +147,6 @@ export const site = {
     payments: { selected: false, provider: '' },
   },
   performance: {
-    preloadFonts: [],
+    preloadFonts: ['bodoni-moda-latin-opsz-normal', 'jost-latin-wght-normal'],
   },
 } satisfies SiteConfig as SiteConfig

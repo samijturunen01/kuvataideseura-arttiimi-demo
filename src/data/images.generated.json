@@ -1,1 +1,197 @@
-{}
+{
+  "hero-taiteiden-yo": {
+    "width": 1150,
+    "height": 1150,
+    "widths": [
+      360,
+      520,
+      720,
+      960,
+      1150
+    ],
+    "fallback": 960
+  },
+  "taiteiden-yo-maalaajat": {
+    "width": 1000,
+    "height": 1333,
+    "widths": [
+      480,
+      720,
+      1000
+    ],
+    "fallback": 1000
+  },
+  "taiteiden-yo-lahikuva": {
+    "width": 1000,
+    "height": 1250,
+    "widths": [
+      480,
+      720,
+      1000
+    ],
+    "fallback": 1000
+  },
+  "nayttely-aitta": {
+    "width": 2000,
+    "height": 1500,
+    "widths": [
+      480,
+      720,
+      1000,
+      1400,
+      2000
+    ],
+    "fallback": 1000
+  },
+  "nayttely-veistokset": {
+    "width": 1400,
+    "height": 1050,
+    "widths": [
+      480,
+      720,
+      1000,
+      1400
+    ],
+    "fallback": 1000
+  },
+  "avajaiset-korttelimuseo": {
+    "width": 1400,
+    "height": 1050,
+    "widths": [
+      480,
+      720,
+      1000,
+      1400
+    ],
+    "fallback": 1000
+  },
+  "nayttely-kirjasto": {
+    "width": 1400,
+    "height": 1050,
+    "widths": [
+      480,
+      720,
+      1000,
+      1400
+    ],
+    "fallback": 1000
+  },
+  "nayttely-kirjasto-maisemat": {
+    "width": 1400,
+    "height": 1050,
+    "widths": [
+      480,
+      720,
+      1000,
+      1400
+    ],
+    "fallback": 1000
+  },
+  "jasenet-tyotilassa": {
+    "width": 2000,
+    "height": 1126,
+    "widths": [
+      480,
+      720,
+      1000,
+      1400,
+      2000
+    ],
+    "fallback": 1000
+  },
+  "pikkujoulut-tyotilassa": {
+    "width": 1400,
+    "height": 1069,
+    "widths": [
+      480,
+      720,
+      1000,
+      1400
+    ],
+    "fallback": 1000
+  },
+  "piha-maria-jotunin-koulu": {
+    "width": 1000,
+    "height": 563,
+    "widths": [
+      480,
+      720,
+      1000
+    ],
+    "fallback": 1000
+  },
+  "teos-laitinen": {
+    "width": 1200,
+    "height": 1766,
+    "widths": [
+      400,
+      640,
+      900,
+      1200
+    ],
+    "fallback": 900
+  },
+  "teos-heiskanen": {
+    "width": 1700,
+    "height": 764,
+    "widths": [
+      480,
+      800,
+      1200,
+      1700
+    ],
+    "fallback": 800
+  },
+  "teos-sokka": {
+    "width": 1800,
+    "height": 1775,
+    "widths": [
+      400,
+      640,
+      900,
+      1300,
+      1800
+    ],
+    "fallback": 900
+  },
+  "teos-antikainen": {
+    "width": 1700,
+    "height": 1189,
+    "widths": [
+      480,
+      800,
+      1200,
+      1700
+    ],
+    "fallback": 800
+  },
+  "teos-sotkasiira": {
+    "width": 1000,
+    "height": 868,
+    "widths": [
+      400,
+      640,
+      1000
+    ],
+    "fallback": 1000
+  },
+  "teos-makelainen": {
+    "width": 526,
+    "height": 340,
+    "widths": [
+      400,
+      526
+    ],
+    "fallback": 526
+  },
+  "teos-heloaho": {
+    "width": 1080,
+    "height": 330,
+    "widths": [
+      480,
+      800,
+      1080
+    ],
+    "fallback": 800
+  }
+}
