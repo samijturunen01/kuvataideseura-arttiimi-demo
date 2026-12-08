@@ -10,11 +10,11 @@
  * Kuvataideseura Arttiimi ry – design system "Märkää märälle" (wet-on-wet).
  * Every colour comes from the measured logo (docs/PROJECT_STATUS.md → Brand kit): the watercolour
  * disc gives the spectrum, the black wordmark gives the ink. Neutrals are tinted toward the
- * logo's warm yellow (paper) and deep blue (ink). Fonts echo the wordmark: Bodoni Moda for the
+ * logo's warm yellow (paper) and deep blue (ink). Fonts echo the wordmark: Libre Bodoni for the
  * high-contrast "TIIMI", Jost for the letter-spaced geometric "KUVATAIDESEURA / KUOPIO".
  */
 @theme {
-  --font-display: 'Bodoni Moda Variable', 'Bodoni 72', Didot, Georgia, serif;
+  --font-display: 'Libre Bodoni Variable', 'Bodoni 72', Didot, Georgia, serif;
   --font-sans: 'Jost Variable', 'Century Gothic', 'Avenir Next', system-ui, sans-serif;
 
   /* Paper and ink (neutrals tinted toward the logo) */

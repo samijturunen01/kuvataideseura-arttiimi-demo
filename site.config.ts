@@ -147,6 +147,6 @@ export const site = {
     payments: { selected: false, provider: '' },
   },
   performance: {
-    preloadFonts: ['bodoni-moda-latin-opsz-normal', 'jost-latin-wght-normal'],
+    preloadFonts: ['libre-bodoni-latin-wght-normal', 'jost-latin-wght-normal'],
   },
 } satisfies SiteConfig as SiteConfig
